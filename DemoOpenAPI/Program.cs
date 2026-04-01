@@ -5,7 +5,7 @@ var builder = Kernel.CreateBuilder();
 
 builder.AddAzureOpenAIChatCompletion(
     deploymentName: "gpt-4o",
-    endpoint: "https://salvatoreaisport.openai.azure.com/",
+    endpoint: "hxxxxx",
     apiKey: "xxxxxxxxxxxxxxxx"
 );
 
